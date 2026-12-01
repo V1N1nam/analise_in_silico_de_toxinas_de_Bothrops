@@ -1,0 +1,11 @@
+especie,rotulo,subfamilia,accession,proteina,regiao,origem_limites,melhor_match_no_pool,especie_do_match,identidade,n_sequencias_da_especie_nessa_subfamilia
+Bothrops asper,fora,PLA2-K49-cterminal,P0C616,Basic phospholipase A2 homolog 4a,KKYKIYPKFFCKK,UniProt REGION,P82114,Bothrops moojeni,71.4,3
+Bothrops pirajai,fora,PLA2-K49-cterminal,P58399,Basic phospholipase A2 homolog piratoxin-1,KLYRYHLKPFCKK,UniProt REGION,Q90249,Bothrops jararacussu,92.3,2
+Bothrops brazili,fora,PLA2-K49-cterminal,P0DTS8,Basic phospholipase A2 homolog 2,KKYRYHLKPLCKK,UniProt REGION,P86453,Bothrops alternatus,92.3,2
+Bothrops brazili,fora,PLA2-K49-cterminal,I6L8L6,Basic phospholipase A2 homolog 2,KKYRYHLKPFCKK,UniProt REGION,Q90249,Bothrops jararacussu,100.0,2
+Bothrops atrox,fora,PLA2-K49-cterminal,Q6JK69,Phospholipase A2 homolog 1,KKYKNNYLKPFCKK,UniProt REGION,P82114,Bothrops moojeni,100.0,1
+Bothrops asper,fora,PLA2-K49-cterminal,P24605,Basic phospholipase A2 homolog 2,KKYRYYLKPLCKK,UniProt REGION,P86453,Bothrops alternatus,100.0,3
+Bothrops pauloensis,taxonomia_ambigua,PLA2-K49-cterminal,Q9IAT9,Basic phospholipase A2 homolog BnSP-7,KKYRYHLKPFCKK,UniProt REGION,Q90249,Bothrops jararacussu,100.0,1
+Bothrops pirajai,fora,PLA2-K49-cterminal,P82287,Basic phospholipase A2 homolog piratoxin-2,KKYRYHLKPFCKK,UniProt REGION,Q90249,Bothrops jararacussu,100.0,2
+Bothrops leucurus,fora,PLA2-K49-cterminal,P86975,Basic phospholipase A2 homolog blK-PLA2,KKYRYHLKPFCKK,UniProt REGION,Q90249,Bothrops jararacussu,100.0,1
+Bothrops asper,fora,PLA2-K49-cterminal,Q9PVE3,Basic phospholipase A2 homolog M1-3-3,KKYKNNYLKPFCKK,UniProt REGION,P82114,Bothrops moojeni,100.0,3
